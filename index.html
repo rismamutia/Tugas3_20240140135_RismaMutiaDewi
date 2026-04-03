@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pendaftaran Peminatan</title>
+
+  <!-- HUBUNGKAN CSS DI SINI -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="header">
+      <h3>Pendaftaran Peminatan</h3>
+    </div>
+
+    <form>
+      <label>Nama</label>
+      <input type="text" id="nama" placeholder="Nama anda">
+
+      <label>NIM</label>
+      <input type="text" id="nim" placeholder="NIM anda">
+
+      <label>Angkatan</label>
+      <select id="angkatan">
+        <option value="">-- Pilih Angkatan --</option>
+        <option value="2021">2021</option>
+        <option value="2022">2022</option>
+        <option value="2023">2023</option>
+      </select>
+
+      <p>Peminatan pada bidang:</p>
+      <div class="radio-group">
+        <label><input type="radio" name="minat" value="Programming"> Programming</label>
+        <label><input type="radio" name="minat" value="Desain"> Desain</label>
+        <label><input type="radio" name="minat" value="Jaringan"> Jaringan</label>
+        <label><input type="radio" name="minat" value="Data"> Data</label>
+      </div>
+
+      <label>Tanggal</label>
+      <input type="date" id="tanggal">
+
+      <label>Alamat</label>
+      <textarea id="alamat" rows="4"></textarea>
+
+      <button type="submit" onclick="kirimData(event)">Submit</button>
+    </form>
+  </div>
+
+  <!-- HUBUNGKAN JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
